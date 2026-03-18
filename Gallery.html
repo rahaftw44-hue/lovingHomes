@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loving Homes Dog Hotel | Gallery</title>
+    <link href="https://fonts.googleapis.com/css2?family=DynaPuff:wght@400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">🐾 Loving Homes</div>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="packages.html">Packages</a></li>
+            <li><a href="gallery.html" class="active">Gallery</a></li>
+            <li><a href="tips.html">Dog Care Tips</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+        </ul>
+    </nav>
+
+    <a href="contact.html" class="contact-btn">Contact Us</a>
+</header>
+
+
+
+<section class="gallery-intro">
+    <div class="container5">
+        <h1>Happy Moments at <span>Loving Homes</span></h1>
+        <p>Take a peek inside our facilities and see why dogs love staying with us!</p>
+    </div>
+            <img src="images/dog3.png" class="team-dog3">
+
+</section>
+
+<section class="gallery-section">
+    <div class="container5">
+
+        <!-- أزرار الفلترة -->
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="guests">Guests</button>
+            <button class="filter-btn" data-filter="rooms">Rooms</button>
+            <button class="filter-btn" data-filter="play">Play Areas</button>
+            <button class="filter-btn" data-filter="grooming">Grooming & Spa</button>
+            <button class="filter-btn" data-filter="activities">Activities</button>
+            <button class="filter-btn" data-filter="vet">Veterinary</button>
+            <button class="filter-btn" data-filter="transport">Transport</button>
+        </div>
+
+        <!-- شبكة الصور -->
+        <div class="gallery-grid">
+            <!-- Guests -->
+            <div class="gallery-item guests"><img src="images/guests1.jpg" alt="Guests 1"></div>
+            <div class="gallery-item guests"><img src="images/happy.jpg" alt="Guests 2"></div>
+            
+            <!-- Rooms -->
+            <div class="gallery-item rooms"><img src="images/rooms.jpg" alt="Rooms 1"></div>
+            <div class="gallery-item rooms"><img src="images/rooms1.jpg" alt="Rooms 2"></div>
+
+            <!-- Play Areas -->
+            <div class="gallery-item play"><img src="images/trainer.jpg" alt="Play Area 1"></div>
+            <div class="gallery-item play"><img src="images/outdoor.jpg" alt="Play Area 2"></div>
+
+            <!-- Grooming & Spa -->
+            <div class="gallery-item grooming"><img src="images/grooming.jpg" alt="Grooming 1"></div>
+            <div class="gallery-item grooming"><img src="images/grooming1.jpg" alt="Grooming 2"></div>
+
+            <!-- Activities -->
+            <div class="gallery-item activities"><img src="images/activ.jpg" alt="Activities 1"></div>
+            <div class="gallery-item activities"><img src="images/active1.jpg" alt="Activities 2"></div>
+
+            <!-- Veterinary -->
+            <div class="gallery-item vet"><img src="images/Veterinary.jpg" alt="Vet 1"></div>
+            <div class="gallery-item vet"><img src="images/veterinary1.jpg" alt="Vet 2"></div>
+
+            <!-- Transport -->
+            <div class="gallery-item transport"><img src="images/pickup.jpg" alt="Transport 1"></div>
+            <div class="gallery-item transport"><img src="images/pickup1.jpg" alt="Transport 2"></div>
+        </div>
+    </div>
+
+    <script>
+
+const filterButtons = document.querySelectorAll(".filter-btn");
+const galleryItems = document.querySelectorAll(".gallery-item");
+
+filterButtons.forEach(button => {
+
+    button.addEventListener("click", () => {
+
+
+        filterButtons.forEach(btn => btn.classList.remove("active"));
+        button.classList.add("active");
+
+        const filter = button.getAttribute("data-filter");
+
+        galleryItems.forEach(item => {
+
+            if(filter === "all"){
+                item.classList.remove("hide");
+            }
+            else if(item.classList.contains(filter)){
+                item.classList.remove("hide");
+            }
+            else{
+                item.classList.add("hide");
+            }
+
+        });
+
+    });
+
+});
+
+</script>
+</section>
+
+
+<section class="social-updates">
+    <div class="container">
+        <div class="device-icon">📱</div>
+        
+        <h2>Follow Us for Daily Updates!</h2>
+        <p>We post daily photos and videos of our guests on Instagram and Facebook. Don't miss a moment of the fun!</p>
+        
+<div class="social-buttons">
+
+    <a href="https://www.instagram.com/" target="_blank" class="btn-insta">
+        📸 @LovingHomesHK on Instagram
+    </a>
+    
+    <a href="https://www.facebook.com/" target="_blank" class="btn-fb">
+        👍 Loving Homes on Facebook
+    </a>
+
+</div>
+    </div>
+
+
+</section>
+<footer class="main-footer">
+    <div class="footer-container">
+        <div class="footer-col about">
+            <div class="footer-logo">
+                <span class="icon-circle">🐾</span>
+                <h2>Loving <span>Homes</span></h2>
+            </div>
+            <p>Hong Kong's premier dog hotel, providing a safe, loving, and comfortable environment for your
+                furry family members since 2014.</p>
+            <div class="social-icons">
+                <a href="https://www.instagram.com/" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.facebook.com/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://twitter.com/" target="_blank"><i class="fab fa-twitter"></i></a>
+                <a href="https://t.me/" target="_blank"><i class="fab fa-telegram-plane"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-col links">
+            <h3>QUICK LINKS</h3>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html">Services & Facilities</a></li>
+                <li><a href="packages.html">Packages</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="dog-care-tips.html">Dog Care Tips</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col contact">
+            <h3>CONTACT US</h3>
+            <ul>
+                <li>📍 22 Happy Valley Lane, Wan Chai, Hong Kong</li>
+                <li>📞 +852 1234 5678</li>
+                <li>📞 +852 8765 4321</li>
+                <li>✉️ hello@lovinghomes.hk</li>
+                <li>🕒 Open 24/7 for boarding guests</li>
+            </ul>
+        </div>
+
+        <div class="footer-col newsletter">
+            <h3>PET NEWS & TIPS</h3>
+            <p>Subscribe for dog care tips, special offers, and cute updates from our guests!</p>
+            <form class="subscribe-form">
+                <input type="email" placeholder="Your email address">
+                <button type="submit">Subscribe 🐾</button>
+            </form>
+            <span class="spam-note">No spam. Unsubscribe anytime.</span>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Loving Homes Pet Hotel, Hong Kong. All rights reserved.</p>
+        <p class="tagline">🐾 Caring for your pets with love since 2014</p>
+    </div>
+</footer>
+
+</body>
+</html>
